@@ -1,0 +1,17 @@
+body {
+  background-image: url(images/téléchargement.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+.bouton {
+  background-color: bisque;
+  color: black;
+  border-color: black;
+}
+.bouton:hover {
+  background-color: black;
+  color: bisque;
+  cursor: pointer;
+}
